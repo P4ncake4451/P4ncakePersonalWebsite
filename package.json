@@ -1,0 +1,25 @@
+{
+  "name": "p4ncake-personal-website",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P4ncake4451/P4ncakePersonalWebsite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/P4ncake4451/P4ncakePersonalWebsite/issues"
+  },
+  "homepage": "https://github.com/P4ncake4451/P4ncakePersonalWebsite#readme",
+  "description": "",
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}

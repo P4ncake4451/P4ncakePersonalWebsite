@@ -25,7 +25,7 @@ let cells_to_unrender = [];
 let rendered_cells = [];
 
 if (window.location.hash == "#all-projects") {
-    document.getElementById("leave").href = "./../all-projects";
+    document.getElementById("leave").href = "./../all-projects/";
 }
 
 root.style.setProperty("--scale", scale+"px");
